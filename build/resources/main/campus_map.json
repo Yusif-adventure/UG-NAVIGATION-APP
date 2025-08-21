@@ -1,0 +1,70 @@
+{
+  "locations": [
+    {
+      "name": "Main Library",
+      "coordinates": {"lat": 5.6342, "lng": -0.2050}
+    },
+    {
+      "name": "JQB",
+      "coordinates": {"lat": 5.6355, "lng": -0.2080}
+    },
+    {
+      "name": "University of Ghana Medical School",
+      "coordinates": {"lat": 5.6345, "lng": -0.2070}
+    },
+    {
+      "name": "Bank of Ghana",
+      "coordinates": {"lat": 5.6350, "lng": -0.2065}
+    },
+    {
+      "name": "Lecture Hall Complex",
+      "coordinates": {"lat": 5.6330, "lng": -0.2040}
+    },
+    {
+      "name": "Sports Complex",
+      "coordinates": {"lat": 5.6325, "lng": -0.2035}
+    },
+    {
+      "name": "Student Centre",
+      "coordinates": {"lat": 5.6340, "lng": -0.2055}
+    }
+  ],
+  "routes": [
+    {
+      "from": "Main Library",
+      "to": "University of Ghana Medical School",
+      "distance": 0.5,
+      "estimated_time": 5
+    },
+    {
+      "from": "Main Library",
+      "to": "Bank of Ghana",
+      "distance": 0.7,
+      "estimated_time": 8
+    },
+    {
+      "from": "University of Ghana Medical School",
+      "to": "Lecture Hall Complex",
+      "distance": 0.6,
+      "estimated_time": 7
+    },
+    {
+      "from": "Lecture Hall Complex",
+      "to": "Sports Complex",
+      "distance": 0.4,
+      "estimated_time": 4
+    },
+    {
+      "from": "Student Centre",
+      "to": "Main Library",
+      "distance": 0.3,
+      "estimated_time": 3
+    },
+     {
+      "from": "Student Centre",
+      "to": "JQB",
+      "distance": 1.5,
+      "estimated_time": 10
+    }
+  ]
+}

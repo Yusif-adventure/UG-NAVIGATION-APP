@@ -1,0 +1,30 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'com.ugnavigate'
+version = '1.0-SNAPSHOT'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+application {
+    mainClass = 'com.ugnavigate.UGNavigateApp'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter:2.5.4'
+    implementation 'com.google.code.gson:gson:2.8.8'
+    implementation 'org.slf4j:slf4j-api:1.7.32'
+}
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
